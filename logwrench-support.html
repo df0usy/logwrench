@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LogWrench Support</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4f1ea;
+            --panel: #fffdf8;
+            --text: #1f2328;
+            --muted: #5f646d;
+            --accent: #b3522d;
+            --border: #ddd3c4;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: linear-gradient(180deg, #efe6d8 0%, var(--bg) 100%);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 20px 80px;
+        }
+
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 18px 40px rgba(64, 44, 27, 0.08);
+        }
+
+        h1, h2 {
+            line-height: 1.2;
+            margin: 0 0 16px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-top: 28px;
+        }
+
+        p, li {
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            margin-bottom: 14px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .footer {
+            margin-top: 28px;
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="card">
+            <span class="eyebrow">Support</span>
+            <h1>LogWrench Support</h1>
+            <p>
+                LogWrench helps you track vehicle maintenance, service history, VIN details,
+                receipts, and photos in one place.
+            </p>
+            <p>
+                If you need help, have a question, or want to report a bug, contact:
+                <a href="mailto:dfauci@gmail.com">dfauci@gmail.com</a>
+            </p>
+
+            <h2>When contacting support, include:</h2>
+            <ul>
+                <li>Your device model</li>
+                <li>Your iOS version</li>
+                <li>Your LogWrench app version</li>
+                <li>A short description of the issue</li>
+            </ul>
+
+            <p>Response times may vary.</p>
+
+            <p class="footer">
+                Privacy Policy:
+                <a href="https://your-username.github.io/your-repo/logwrench-privacy.html">
+                    https://your-username.github.io/your-repo/logwrench-privacy.html
+                </a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>
